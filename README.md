@@ -23,9 +23,5 @@ Panel pencere çözünürlüğü seçimi ile hareket bulanıklığı, radyal bul
 
 3421686 geçişinde 46.889 oynanış kararı önceki sürümden taşındı. Ayrı Windows kopyasında 73.672 metin kimliği geri okundu. Canlı kurulumda 12 arşiv dosya özetiyle doğrulandı. 450 metin ve 8 yardımcı arşiv uyarlama bekliyor. Yeni sürümdeki yazı tipi, taşma ve ekran yerleşimi incelemesi sürüyor. [Geliştirme notları](GELISTIRME-NOTLARI.md)
 
-## Kaynaklar
 
-Promilia Panel bağımsız bir topluluk çalışmasıdır. Yama motoru [AP-English](https://github.com/torikushiii/AzurPromiliaEnglish) projesinden yararlanır. Çeviri incelemelerinde [CPDD](https://github.com/Lani27/azur-promilia-english-patch) ve topluluk başvuru materyalleri de kullanıldı. Yama motorunun lisansı ZIP’teki `LICENSE` dosyasında yer alır.
-
-[Yostar kullanım koşulları](https://home.azurpromilia.jp/terms/user)
 
