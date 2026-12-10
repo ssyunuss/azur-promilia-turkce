@@ -1,0 +1,4 @@
+kimlik	kaynak	hedef
+ornek-1	Send {count} letters.	{count} mektup gönder.
+ornek-2	<color=#fff>Open</color>|<color=#fff>Close</color>	<color=#fff>Aç</color>|<color=#fff>Kapat</color>
+ornek-3	Wait 0.5 seconds.	0,5 saniye bekle.
