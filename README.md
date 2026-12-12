@@ -2,11 +2,11 @@
 
 Azur Promilia’nın Japonca Windows istemcisi için geliştirdiğim Türkçe yama ve ayar uygulaması.
 
-**[Promilia Panel’i indir · Windows x64](https://github.com/ssyunuss/azur-promilia-turkce/releases/tag/3421686)**
+**[Promilia Panel’i indir · Windows x64](https://github.com/ssyunuss/azur-promilia-turkce/releases/tag/3421686-tr-final)**
 
 | Uyumlu oyun derlemesi | Paket |
 | --- | --- |
-| `3421686` | `Promilia-Panel-3421686-Windows-x64.zip` |
+| `3421686` | `Promilia-Panel-3421686-Windows-x64-Final.zip` |
 
 ## Kurulum
 
@@ -21,7 +21,5 @@ Panel pencere çözünürlüğü seçimi ile hareket bulanıklığı, radyal bul
 
 ## Sürüm durumu
 
-3421686 geçişinde 46.889 oynanış kararı önceki sürümden taşındı. Ayrı Windows kopyasında 73.672 metin kimliği geri okundu. Canlı kurulumda 12 arşiv dosya özetiyle doğrulandı. 450 metin ve 8 yardımcı arşiv uyarlama bekliyor. Yeni sürümdeki yazı tipi, taşma ve ekran yerleşimi incelemesi sürüyor. [Geliştirme notları](GELISTIRME-NOTLARI.md)
-
-
+Son paket 3421686 derlemesiyle uyumludur. Türkçe metin ve arayüz düzenlemeleri, Çiftlik Araştırması, Yeşim Onarımı, Gezi Günlüğü ve Etkinlik Araştırması güncellemelerini içerir. 19 arşiv ayrı Windows kurulumunda doğrulandı ve Japoncaya dönüşte özgün dosya özetleriyle eşleşti. [Geliştirme notları](GELISTIRME-NOTLARI.md)
 
